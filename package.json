@@ -1,0 +1,22 @@
+{
+  "name": "text-to-image-generator",
+  "version": "1.0.0",
+  "description": "A web application that generates images from text descriptions using Stable Diffusion",
+  "main": "app.py",
+  "scripts": {
+    "start": "python app.py",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "stable-diffusion",
+    "text-to-image",
+    "gradio",
+    "python"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+} 
